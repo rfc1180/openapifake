@@ -1,5 +1,8 @@
 # openapifake
 
+[![CI](https://github.com/rfc1180/openapifake/actions/workflows/ci.yml/badge.svg)](https://github.com/rfc1180/openapifake/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Zero-dependency instant local HTTP mock server from any **OpenAPI 3.x JSON** specification.
 
 ## Why
@@ -9,6 +12,10 @@ Frontend and integration work often stalls waiting on a backend endpoint, while 
 ## Install
 
 ```bash
+# Try instantly without installing (requires uv)
+uvx --from git+https://github.com/rfc1180/openapifake.git openapifake --help
+
+# Or install permanently
 pip install git+https://github.com/rfc1180/openapifake.git@v0.1.0
 ```
 
@@ -40,6 +47,11 @@ openapifake openapi.json --dry-run --json
 | `--list-routes`, `--dry-run` | Print compiled routes and exit without starting the server |
 | `--json` | Emit route table as JSON (with `--list-routes` / `--dry-run`) |
 | `--version` | Print installed version |
+
+## Related
+
+- [hookbox](https://github.com/rfc1180/hookbox) — local webhook catcher, inspector & replayer
+- [httpprobe](https://github.com/rfc1180/httpprobe) — concurrent HTTP/API latency profiler & CI SLA gate
 
 ## License
 
